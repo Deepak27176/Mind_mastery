@@ -1,0 +1,82 @@
+# This workflow will install Python dependencies, run tests and lint with a single version of Python
+# For more information see: https://docs.github.com/en/actions/automating-builds-and-tests/building-and-testing-python
+
+name: FastApi Backend
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+
+    runs-on: ubuntu-latest
+
+    steps:
+    - uses: actions/checkout@v4
+    - name: Set up Python 3.10
+      uses: actions/setup-python@v3
+      with:
+        python-version: "3.10"
+    - name: Install dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install flake8 pytest
+        if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+    - name: Lint with flake8
+      run: |
+        # stop the build if there are Python syntax errors or undefined names
+        flake8 . --count --select=E9,F63,F7,F82 --show-source --statistics
+        # exit-zero treats all errors as warnings. The GitHub editor is 127 chars wide
+        flake8 . --count --exit-zero --max-complexity=10 --max-line-length=127 --statistics
+    # - name: Test with pytest
+    #   run: |
+    #     pytest
+  
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+
+    - name: Deploy to Server via SSH
+      uses: appleboy/ssh-action@master
+      with:
+        host: ${{ secrets.SSH_HOST }}
+        username: ${{ secrets.SSH_USER }}
+        key: ${{ secrets.SSH_PRIVATE_KEY }}
+        script: |
+          # Define variables
+          APP_DIR="mindmastery"
+          REPO_URL="https://${{ secrets.GH_PAT }}@github.com/harender44/mindmastery.git"
+          
+          # Remove old directory if it exists
+          if [ -d "$APP_DIR" ]; then
+            echo "Deleting old project directory..."
+            rm -rf "$APP_DIR"
+          fi
+          
+          # Clone fresh repository
+          echo "Cloning new repository..."
+          git clone $REPO_URL $APP_DIR
+          
+          # Activate virtual environment
+          source env/bin/activate
+
+          # Navigate to project directory
+          cd $APP_DIR || exit 1
+          
+          # Install dependencies
+          pip install -r requirements.txt
+          
+          # Restart the service
+          sudo systemctl restart mindmastery
+    

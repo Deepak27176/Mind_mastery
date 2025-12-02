@@ -1,0 +1,725 @@
+SAMPLE COPY OF BOOK/CHAPTERS/CONFERENCE PROCEEDINGS PUBLISHED
+BY AMET FACULTY
+
+ 
+
+ 
+
+Se
+
+Metabolites of Plant Growth-Promoting 1 5
+Rhizobacteria for the Management
+of Soilborne Pathogenic Fung! !n Crops
+
+M. Jayaprakashvel, C. Chitra, and N. Mathivanan
+
+Se
+
+15.1. Introduction
+
+Soilborne pathogenic organisms are those pathogenic organisms which inhabit and
+partly or fully complete their life cycle in the soil environment by causing various
+diseases in plants and cause extensive damage. These diseases caused by soilborne
+pathogens are collectively known as soilborne diseases. Soilborne diseases occur in
+a wide variety of plants such as fruits and vegetables, ornamental plants, trees, and
+shrubs. Fungi, oomycetes, nematodes, viruses, and few parasitic plants have been
+considered as causative agents for the soilborne diseases. Diseases caused by soil-
+borne pathogens are one among the most significant biological stress to the plants.
+Soilborne fungi such as Rhizoctonia, Fusarium, Macrophomina, Sclerotiana,
+Sclerotium, Gaeumannomyces graminis including oomycetes Pythium and
+Phytophthora are the major causal agents of significant soilborne plant diseases
+(Mathivanan et al. 2006; Jayaprakashvel and Mathivanan 2011). Hence, soilborne
+pathogenic fungi (SBPF) are considered as one of the major limiting factors for the
+growth and yield of crop plants world over. These SBPF may cause severe damage
+to crop plants and could incite rot diseases in seedlings and vascular systems and
+roots of crop plants (Mishra et al. 2015).
+
+Rhizosphere of plants is one of the most dynamic and competitive ecosystems.
+Both beneficia? and harmful microorganisms constantly compete with each other
+
+in the cthizosphere region because of the root exudates and other
+
+ 
+
+M. Jayaprakashvel (4)
+Biocontrol and Microbial Metabolites Lab, Centre for Advanced Studies in Botany.
+University of Madras, Chennai, India
+
+Department of Marine Biotechnology. Academy of Maritime Education and Training
+(AMET), Chennai, India
+
+C. Chitra - N. Mathivanan (63)
+
+Biocontro! and Microbial Metabolites Lab, Centre for Advanced Studies in Botany,
+University of Madras, Chennai, India
+
+© Springer Nature Singapore Pte Ltd. 2019 293
+A. B. Singh etal. (eds.), Secondary Metabolites of Plant Growth Promoting
+Rhizomicroorganisms, bttps://doi.org/10.1007/978-98 l-13-5862-3_15
+
+ 
+
+ 
+
+ 
+
+S. NO. 342
+
+ 
+
+ 
+
+ 
+
+CHAPTER 1
+
+INDIGENOUS LIVE FEED AND
+ITS IMPORTANCE IN AQUA-HATCHERIES
+
+K. Altaff
+ai-600014.
+
+PG. and Research Dept. of Zoology, The New College, Chenn
+ae
+
+INTRODUCTION
+For the past three decades many marine and estuarine cultivable species of finfish and shellfish have been
+domesticated and their captive development of broodstock, breeding and spawning technology has been well
+established. As a result of this biotechnological development, commercial scale production of seeds of many fish
+and shellfish in the hatcheries is practiced all over the world. Large quantum of larvae of molluscs, shrimps and
+fish are reared and farmcd leading to production of the animal protein. The larval cultivation is generally carried
+out under contolled hatchery conditions wich specific culture techniques which are different from nursery and
+grow-out procedures. The difference in larval rearing techniques are mainly due to their small size, small gabe,
+fragile nature, not fully developed receptors and digestive system which necessitate research and adoption of
+appropriate husbandry techniques like feeding strategies, maintenance of water quality and microbial control. In
+this regard the larval nucrition in general and that of the sensitive first-feeding larvae in particular, has become one
+of the major bottleneck preventing the full commercialization of many farmed fish and shellfish species.
+
+Feeding habit of fishes in narural warer bodies is varied among the different species bu all che fishes require
+
+prorein rich live food for their berter growth, efficient breeding and survival. The larval development of finfish
+
+and shellfish shows species-specific variations for example, in the case of shrimp species one of the problem is the
+developing larvae have to pass through different larval stages, first as a herbivorous filter feeding larva and then
+ro a camivorous larva with predatory behaviour. Mouth size of the larvae at first feeding stage is another factor
+
+f the food particles which can be ingested, The mouth size is correlated wich
+
+which mechanically restricts the size o!
+body size, which in turn is influenced by egg diameter and the period of endogenous feeding. The developmental
+dicares the possibility of the larvae to digest the food
+
+stauus of the digestive system of the first feeding larvae also in
+ingested. For example, first- feeding salmon alevins already have a well-developed digestive tract with functioning
+
+enzyme system which allows the digestion of feed crumbles on first-feeding. By contrast, Gilthead sea bream
+Iasvae do not have a functional stomach, but only a short digestive tract with few functional enzyme systems at
+the onset of first-feeding. These fish larvae rely on a food source thar is easily digestible, contains enayme systems
+which allow autolysis and supplies all che essential nutrients required by the larval predator, Compared ro live feed,
+formulated feeds do not generally meet all these requirements and usually result in poor growth and survival in
+small fish larvae such as the Gilthead seabream (Lavens and Sorgeloos, 1996).
+
+Ir is well established that the Jive food organisms meet all the necessary criteria for the small larvae of all
+commercially important fishes. Further, for food to be ingested by a larva, it first has co be detected, and hence
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ASSESSMENT OF SERVICE QUALITY IN HEALTH
+INSURANCE SECTOR A STUDY WITH SPECIAL
+REFERENCE TO CHENNAI CITY
+
+Archers & Elevators Publishing House
+www.aeph.in y
+
+ 
+
+ 
+
+ 
+
+S. No- 429
+
+ISBN: 978-81-945156-7-8 AMET University
+
+1. DATA MINING
+
+1.1 Introduction
+
+Data mining is the process of discovering patterns in large data sets involving
+methods at the intersection of machine learning, statistics, and database
+systems. Data mining is an interdisciplinary subfield of computer science with an
+overall goal to extract information (with intelligent method) from a data set and
+transform the information into a comprehensible structure for further use. Data
+mining is the analysis step of the "knowledge discovery in databases" process, OT
+KDD. Aside from the raw analysis step, it also involves database and data
+management aspects, data pre-processing, model and inference considerations,
+interestingness metrics, complexity considerations, post-processing of discovered
+structures, visualization, and online updating.
+" js in fact a misnomer, because the goal is the
+
+The term "data mining
+unts of data, not the extraction
+
+extraction of patterns and knowledge from large amo
+(mining) of data itself.
+
+It also is a buzzword and is frequently applied to any form of large-scale data
+or information processing (collection, extraction, warehousing, analysis, and
+statistics) as well as any application of computer decision support system,
+including artificial intelligence (e.g., machine learning) and business intelligence.
+
+The actual data mining task is the semi-automatic or automatic analysis of
+large quantities of data to extract previously unknown, interesting patterns such as
+groups of data records (cluster analysis), unusual records (anomaly detection), and
+dependencies (association rule mining, sequential pattern mining). This usually
+involves using database techniques such as spatial indices. These patterns can then
+be seen as a kind of summary of the input data, and may be used in further analysis
+or, for example, in machine learning and predictive analytics. Data mining steps
+might identify multiple groups in the data, which can then be used to obtain more
+accurate prediction results by a decision support system. Neither the data collection,
+data preparation, nor result interpretation and reporting is part of the data mining
+step, but do belong to the overall KDD process as additional steps.
+
+The related terms data dredging, data fishing, and data snooping refer to the
+use of data mining methods to sample parts of a larger population data set that are (
+
+7
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+S. No- 416
+
+Role of metal and amino ac
+and microhardness propert
+
+crystals
+
+ 
+
+* — (QHZ
+id on the growth
+ies of tartaric acic
+
+Cite as: AIP Conference Proceedings 2117. 020021 (2019):
+
+Published Online: 28 June 2019
+
+K. Rajesh, A. Mani. K. Anandan, K. Gayathel, and A. Arun
+
+Al [2 Conference Proceedings
+
+Enter Promotion Code
+
+Peel ty ie
+print proceedings!
+
+AIP Conference Proceedings 2117. 020021 (2019); )'' 27-920
+
+© 2019 Author(s).
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Dr. D. RAJASEKAR
+Dr. K. RAVISHANKAR
+
+,
+
+ 
+
+ 
+
+ 
+
+reins
+I iu Day Raju, psd OS gcd bys Ld Wo
+
+ 
+
+ 
+
+ 
+
+/
+|
+!
+
+ 
+
+S. No- 525
+
+ 
+
+ 
+
+ 
+
+CIRCUIT
+THEOR'?
+
+FOR SECOND SEMESTER B.E., B.TECH. STUDENTS
+Common to EEE , ElE, Biomedical, Medical Electronics GICE Branches
+
+ne BOE
+INCLUDES
+Part A - Questions & Answer
+Worked Problems
+
+Latest Anna University
+Solved Question Papers
+
+Dr. A. Nazar Ali
+J.H. Hailma
+C. Gnanavel
+
+\ A MARUTH
+PUBLISHERS
+
+Wreting For Your Success
+
+ 
+
+ 
+
+ 
+
+ 
+
+é. PRAI THIBA
+
+K.VANCHINAT
+C.GOKUL p 5
+
+Published By:
+
+ESH PUBLICATIONS, STN, /,
+3/151 - A,Muthuromalingapuram, Kalloorant Post, Aruppukotial Taluk, & (( } }) Z
+Virudhunagor District, Tamilnadu 4 Et i]
+India, Pincode - 626 105
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+S. No. 234
+
+I Conference on Shi
+
+Proceedings of the
+(ICSOE 2018), October 25-26, 2018
+Volume 1: ICSOE 2018
+ISBN: 978-93-85434.72
+(AMET), Chennai (TN
+
+Internationa
+
+)— 603 112, India.
+
+-3, Copyrights © 2019 by Academy of Maritime Education and Training
+
+ 
+
+pbuilding & Offshore Engineering 2018
+
+Pe CReanal (TN)= 60312 India
+
+HYDRODYNAMIC ANALYSIS OF SPAR PLATFORM TO SUPPORT A 6 MW
+WIND TURBINE
+
+P P Vijith
+Assistant Professor, AMET, Chennai, 603 112
+
+Abstract:
+
+A detailed study on offshore floating wind turbines,
+the working principle of SPAR floater and the
+conceptual design of SPAR floating platform used for
+floating wind turbines are presented. This work
+discusses the Preliminary design methodology of
+SPAR floating structure for the DOWEC 6MW
+offshore wind turbine.Structural design and stability
+is done analytically as per the API RP 2A Buckling
+Stress analysis is examined with ANSYS
+software.Heave and pitch motions have been chosen
+
+as the critical design parameter. And the
+hydrodynamic numerical simulations have been
+performed using Pancl method
+
+1, INTRODUCTION
+
+Nowadays the demand for renewable energy has
+increased significantly. Onshore wind farms are
+currently reaching their capability limits, and
+the trend is to move offshore. Earlier periods,
+offshore wind farms adopt fixed structures as
+support. These are not suitable to exploit sites
+with deep water depth. In the past, the oil and
+gas industry answered to this challenge by
+adopting floating structures, and today they are
+common in use.
+
+Compared to fixed structures, floating support
+structures must provide enough buoyancy to
+sustain the wind turbine weight plus its own
+weight. Enough rotational stability also has to
+provide to prevent the system from capsizing,
+and good wave response motion to prevent the
+
+structures from experiencing large dynamic
+
+loads or compromise the performance of the
+wind turbine.
+
+This thesis describes only the conceptual and
+preliminary stages of the support
+Structure design process.
+
+floating
+
+1.1 Spar-type floating wind turbine
+
+Fig.1Spar-type floating wind turbine
+
+The spar-type wind turbine consists the floating
+foundation which is referred as the floater, the
+tower and the rotor-nacelle assembly (RNA).
+The floater may be towed in the horizontal
+position to calm waters near the deployment
+site. It is then upended, stabilized, and the tower
+and the RNA mounted by a derrick crane barge-
+type before finally being towed by escort tugs in
+the vertical position to the deployment site for
+connection to the mooring system . The floating
+foundation consist a steel and/or concrete
+cylinder filled with a ballast of water and
+gravels to keep the centre of gravity well below
+the centre of buoyancy which ensures the wind
+turbine floats in the sea and stays upright since
+
+207
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+S. No. 165
+
+ 
+
+ 
+
+ 
+
+RETAIL MANAGEMENT
+
+Dr. J. Rengamani
+G. Balasubramani
+D. Rajasekar
+
+ 
+
+ 
+
+ 
+
+ 
+
+S. No - 102
+
+ 
+
+ 
+
+ 
+
+DATA STRUCTURES
+
+Le
+3. k+l} = eli,
+
+Sahara Publications
+
+ 
+
+12
+
+Col. Dr. G. Thiruvasagam
+
+© Dr. D. Rajasekar
+
+ 
+
+ 
+
+S. No - 35
+
+ 
+
+ 
+
+13
+
+ 
+
+ 
+
+ 
+
+edition 2017
+
+ae Col. Dr, G. Thiruvasagam and Dr. D, Rajashekar 4
+
+on yright © 2017 Inevitable Sofutions Pvt Ltd. All Rights Reserved,
+op’ i
+
+ISBN 978-81 -934321-0-5 _
+i ication which is material protected by this copyright ng
+ights reserved. No part of this publicat!
+ee rotuced or transmitted or utilized or stored in any form or by any ae now inewn 3 pascal
+ae digital or mechanical, including photocopying, scanning, — aa : Rif ean
+retrieval system, without prior written permission from the publisher. This
+enclosed are protected under copyright by the Publisher.
+
+Notifications
+
+Information and best practice in today’s world are constantly changing. As ciao ap ~ velar é
+our knowledge by newer research methods and improved professional practices SEP a ond
+may vary. Information contained in this book has been published by Inevitable So! ne c : co
+
+obtained by its Authors from sources believed to be reliable and are correct to ie best of the
+However, to the
+
+fullest extent of the law, neither the Publisher nor the authors and contributors shall in
+liable for any errors, omissions or damage
+
+‘sas a matter of products Jiability, negligence or otherwise,
+of use of this information or procedure of any methods, products, instructions or ideas contained in thep
+material herein and specifically disclaim ar
+
+ny implied warranties or merchantability or fitness for any parts
+al such as drawings, paintings, Fi 5
+‘ducational purposes only, so as to aptly explain an academic concept in the contents so
+yright of anyone Required
+
+All visual materi
+by authors for ev
+infringe the cop
+applicable. If however there are
+use of same, as directed by
+
+photographs, plans, logos, designs, films, cartoons, etc am
+permissions, if any have been endeavoured from the originators
+any omissions the publisher is willing to apply for required permissions ¢
+
+the originator. J
+Editor. Lucy. P
+
+Designing and Type Setting: Steve
+
+INEVITABLE SOLU
+
+TIONS PvT LTD,
+PC4, Bazaar Street,
+
+Collector Nagar,
+
+Anna Nagar West Extn,
+
+Chennai ~
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+S. No - 148
+
+RELI) no Fey ust eos
+MACHINES
+
+ 
+
+ 
+
+<= Dr. A. KALIRASU
+
+=
+
+CMa ice liC ed R. SUNDAR
+
+ 
+
+ 
+
+ 
+
+MANUAL ON ISOLATION, |
+OBSERVATION AND
+IDENTIFICATION OF
+ENDOPHYTIC FUNGI
+
+Publisher
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Burysuqng sweproy '\
+
+LYTaWY'Ti3,7
+
+wajsAs juawabeuew
+sUeWWOad aAINIaxXy
+
+webulereyueg weueneBuoog
+
+ao
+
+9-€S096-6S9-E-86
+
+IM
+
+“syeusnol
+
+Joisey edi ybiy pue paxaput sndods ui sapipe
+
+‘| ind sey a} uawabevew oyojiod
+
+pue sishjeue Qundas pue juawabeuew sanijeniag
+Buijunordy ay!) sasino> Burydeay ul aduauadKS
+
+api 8 sey H “AisuaAIUA L3WWY '|OO\4DS ssauisng 13
+Ul Jossajoid yueIsIssy Se BulyJom WeUeAeBU0OYg'S 3g
+
+RS laelth tess vie NeW UE at)
+belle Be Lie aS
+MT. Toots
+
+a
+
+N
+
+|
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+S. No- 79
+
+HEAT AND MASS
+TRANSFER
+
+Dr. A. BALASUBRAMANIAN
+Assistant Professor
+Department of Petroleum Engineering
+AMET UNIVERSITY
+
+CBA PUBLISHERS
+CHENNAI
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+© Copyright 2016 CBA Publishers
+
+This book contains information obtained from authentic and highly regarded sources, Reprinted
+
+material is quoted with permission, and sources are Indicated, Reasonable efforts have been made
+to publish reliable data and information, but the author and the publisher cannot assume respon-
+sible for the validity of all materials or ‘for the consequences of their use. Neither this book nor any
+
+part of it may be reproduced or transmitted in any form or by any means, electronic or mechani-
+cal, including photocopying, microfi Iming and recording, or by an information storage or retrieval @
+system, without prior permission in writing from the publishers. Publishers are not responsible for
+plagarism of contents and authors are fully responsible for any legal consequences thereof.
+
+The consent of CBA Publishers does not extend to copying for general distribution, for promotion,
+for creating new works, or for resale, Specific permission must be obtained in writing from CBA
+Publishers for such copying. The export rights of this are vested solely with the publisher.
+
+Direct inquiries: 1, Thenmozhi Nagar, Third Street, Keelkattalal,
+Chennal 600 117,
+Phone: 044 2247 0770, 22580770, 94440-40272
+
+Email: cbapublisher mail.co:
+ISBN: 978-93-80430-39-4 “ "
+
+Printed by Sigma Prints, Chennai,
+
+ 
+
+ 
+
+ 
+

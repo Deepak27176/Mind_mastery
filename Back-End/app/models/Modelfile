@@ -1,0 +1,17 @@
+
+
+FROM /usr/share/ollama/.ollama/models/blobs/sha256-2bada8a7450677000f678be90653b85d364de7db25eb5ea54136ada5f3933730
+TEMPLATE """{{- if .Messages }}
+{{- if or .System .Tools }}<|im_start|>system
+{{- if .System }}
+{{ .System }}
+{{- end }}
+{{- if .Tools }}
+
+
+
+https://github.com/ollama/ollama/blob/main/docs/modelfile.md
+
+https://www.youtube.com/watch?v=QTv3DQ1tY6I
+
+  
